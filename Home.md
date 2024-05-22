@@ -1,4 +1,6 @@
 # 1. Introducción
+---
+![Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)
 
 El presente trabajo académico final escrito de la materia **Herramientas para Inteligencia Articifial**, tiene la finalidad de _Generar una aplicación de inteligencia artificial que use librerías de software libre a través de herramientas colaborativas._
 
@@ -11,6 +13,3 @@ Planteamiento:
 * Usar algún algoritmo de aprendizaje automático o aprendizaje profundo.
 * Generar un modelo.
 * Consumir el modelo desde servicio web.
-
----
-![Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)
