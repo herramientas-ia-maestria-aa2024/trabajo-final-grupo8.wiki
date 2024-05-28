@@ -2,7 +2,10 @@
 ---
 ![Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)
 
-El presente trabajo académico final escrito de la materia **Herramientas para Inteligencia Articifial**, tiene la finalidad de _**Generar una aplicación de inteligencia artificial que use librerías de software libre a través de herramientas colaborativas.**_
+***Objetivos***
+**Genera una aplicación de inteligencia artificial que use librerías de software libre a través de herramientas colaborativas.
+**Aplicar herramientas y técnicas para la recolección, análisis y presentación de datos relacionados con la Inteligencia Artificial.
+**Identificar oportunidades para desarrollar y dirigir proyectos tecnológicos en campos específicos de la inteligencia artificial.
 
 El presente trabajo demostrará lo aprendido en las semanas de la materia.
 
