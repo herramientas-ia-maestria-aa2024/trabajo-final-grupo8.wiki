@@ -7,6 +7,7 @@
 - Aplicar herramientas y técnicas para la recolección, análisis y presentación de datos relacionados con la Inteligencia Artificial.
 - Identificar oportunidades para desarrollar y dirigir proyectos tecnológicos en campos específicos de la inteligencia artificial.
 
+
 **Actividades realizadas**
 1. Plataforma colaborativa seleccionada: Jupyter Lab
 2. Datasets elegidos; Origen  CSV y tabla de base de datos MySql.
@@ -17,7 +18,8 @@
    Cantidad de Clientes por Provincias: Distribución geográfica de los clientes.
 
    - Matplotlib:
-   Relación entre Número de Clientes y Total de Ventas por Provincia: Análisis de la relación entre el número de clientes y el total de ventas.
+   Relación entre Número de Clientes y Total de Ventas por Provincia: 
+   Análisis de la relación entre el número de clientes y el total de ventas.
    Cantidad de Ventas por Usuario y Caja: Distribución de ventas por usuario y caja.
 
    - Bokeh:
