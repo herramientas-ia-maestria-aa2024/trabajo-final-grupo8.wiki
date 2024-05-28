@@ -7,6 +7,14 @@ El presente trabajo académico final escrito de la materia **Herramientas para I
 El presente trabajo demostrará lo aprendido en las semanas de la materia.
 
 Se realizarán las siguientes actividades:
+1. Seleccionar una plataforma: Jupyter Lab / Google Colab / DeepNote
+2. Usar dos datasets, uno que tiene origen en un CSV y otro que está en una base de datos.
+3. Consumir la información de los datasets final a través de la librería Pandas.
+Agregar 5 columnas al dataset, en función del contexto de los datos
+4. Realizar visualizaciones a través de:
+- Matplotlib
+- Bokeh
+- Pywalker
 
 * Seleccionar una plataforma web para el desarrollo: Jupyter Lab / Google Colab.
 * Usar dos datasets, uno que tiene origen en un CSV y otro que está en una base de datos.
